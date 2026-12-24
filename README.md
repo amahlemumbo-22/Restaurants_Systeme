@@ -2,7 +2,7 @@ RESTAURANTS SYSTEM
 
 A multi-restaurant ordering app that lets customers discover different restaurants, browse menus, order for pickup or delivery, book tables, and track their order history in one place.
 
-FRATUERES
+FEATURES
 - Browse multiple restaurants and menus
 - Order for pickup or delivery
 - Book a table / reservation
